@@ -15,7 +15,7 @@
 <div align="center" width="150px">
   
 # Hi, I'm Kaii!
-For some time I’ve been exploring the Rust programming language, and the wide range of linux based operating systems. I love learning how things work under the hood! I also enjoy developing for Mac and iOS. I often find myself caught up in yet another project that initiated through curiosity.
+For some time I’ve been exploring the Rust programming language, and the wide range of Linux based operating systems. I love learning how things work under the hood! I also enjoy developing for Mac and iOS. I often find myself caught up in yet another project that initiated through curiosity.
 
 # 
 
